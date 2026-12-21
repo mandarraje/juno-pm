@@ -4,12 +4,15 @@
 
 ## Prototype link
 
-_The public share URL from your build tool._
+https://claude.ai/artifact/Q3UE7JBEi4cRcvEFjpwHSF
 
 _____
 
 ## What it demonstrates
 
-_The one flow this prototype proves._
+- who it's for - Product Managers
+- Task: what it does - Turn scattered signals into real insights - creates issues, assigns priorities, sends reminders, shows daily & weekly trends; All based on verified facts. 
+- Constraints: what it can't do - Make up customer needs, invent & post financial data.  
+- Format: Simple interface with a lot of insights.
 
 _____
